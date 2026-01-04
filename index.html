@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 Movie Reservation</h1>
+
+    <form id="movieForm">
+        <label>Customer Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Select Movie</label>
+        <select id="movie">
+            <option value="">-- Select Movie --</option>
+            <option value="150">Avengers (₹150)</option>
+            <option value="120">Avatar (₹120)</option>
+            <option value="100">Jawan (₹100)</option>
+        </select>
+
+        <label>Select Date</label>
+        <input type="date" id="date">
+
+        <label>Select Time</label>
+        <select id="time">
+            <option value="">-- Select Time --</option>
+            <option>10:00 AM</option>
+            <option>1:00 PM</option>
+            <option>4:00 PM</option>
+            <option>7:00 PM</option>
+        </select>
+
+        <label>Number of Seats</label>
+        <input type="number" id="seats" min="1">
+
+        <button type="button" onclick="bookMovie()">Book Now</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
